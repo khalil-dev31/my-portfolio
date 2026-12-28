@@ -1,4 +1,3 @@
-
 import { ArrowDownRight, ArrowUpRight, Code2 } from "lucide-react";
 import "./Hero.css";
 
@@ -6,7 +5,6 @@ function Hero() {
   return (
     <section className="hero" id="home">
       <div className="hero-content">
-
         <div className="hero-status">
           <span className="status-dot"></span>
           Open to opportunities
@@ -23,9 +21,13 @@ function Hero() {
         </h1>
 
         <p className="hero-description">
-          I'm a Web Developer and Management Information Systems
-          graduate-in-progress, passionate about building modern
-          web applications and solving real-world problems through technology.
+          <p>
+            I specialize in backend development, with a focus on building
+            scalable server-side applications, designing RESTful APIs, and
+            managing databases. I am passionate about developing secure,
+            efficient, and reliable systems that deliver practical solutions to
+            real-world challenges.
+          </p>
         </p>
 
         <div className="hero-buttons">
@@ -46,7 +48,6 @@ function Hero() {
           <span className="tech-separator">/</span>
           <span>Problem Solving</span>
         </div>
-
       </div>
 
       <div className="hero-decoration">
@@ -55,7 +56,11 @@ function Hero() {
         <div className="hero-square">
           <Code2 size={65} strokeWidth={1} />
         </div>
-        <span className="decoration-text">CREATIVE<br />DEVELOPER</span>
+        <span className="decoration-text">
+          CREATIVE
+          <br />
+          DEVELOPER
+        </span>
       </div>
 
       <div className="hero-bottom">
